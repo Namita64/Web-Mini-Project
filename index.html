@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Aura - Interior Design Solutions in Bangalore</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                       url('https://images.unsplash.com/photo-1600210492493-0946911123ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=1474&q=80') 
+                       no-repeat center center/cover;
+        }
+        /* Form Messages */
+        .form-message {
+            margin-top: 15px;
+            padding: 10px 15px;
+            border-radius: 4px;
+            display: none;
+        }
+
+        .form-message.success {
+            display: block;
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .form-message.error {
+            display: block;
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>Design <span>Aura</span></h1>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#home" class="active">Home</a></li>
+                        <li><a href="#bathroom">Bathroom</a></li>
+                        <li><a href="#bedroom">Bedroom</a></li>
+                        <li><a href="#dining">Dining</a></li>
+                        <li><a href="#living">Living Room</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Transform Your Home with Design Aura</h1>
+                <p>Bathroom • Bedroom • Dining • Living Room</p>
+                <a href="#contact" class="btn">Get a Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Design Aura</h2>
+                <p>Your trusted partner in interior design solutions</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>At Design Aura, we believe in creating spaces that inspire and reflect your unique personality. With years of experience in the industry, our team of expert designers is dedicated to delivering exceptional interior design solutions tailored to your needs.</p>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1616486338815-3d98d60c7af3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Modern Living Room">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Services Section -->
+<section class="features">
+    <div class="container">
+        <div class="feature-item" onclick="scrollToSection('bathroom')">
+            <i class="fas fa-bath"></i>
+            <h3>Bathroom</h3>
+            <p>Luxurious and functional bathroom designs</p>
+        </div>
+        <div class="feature-item" onclick="scrollToSection('bedroom')">
+            <i class="fas fa-bed"></i>
+            <h3>Bedroom</h3>
+            <p>Comfortable and stylish bedroom solutions</p>
+        </div>
+        <div class="feature-item" onclick="scrollToSection('dining')">
+            <i class="fas fa-utensils"></i>
+            <h3>Dining</h3>
+            <p>Elegant dining spaces for memorable meals</p>
+        </div>
+        <div class="feature-item" onclick="scrollToSection('living')">
+            <i class="fas fa-couch"></i>
+            <h3>Living Room</h3>
+            <p>Beautiful and inviting living spaces</p>
+        </div>
+    </div>
+</section>
+
+   <!-- Testimonials Section -->
+<section id="testimonials" class="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <h2>Client Testimonials</h2>
+            <p>What our clients say about our work</p>
+        </div>
+        
+        <div class="testimonial-slider">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Design Aura transformed our home beyond our expectations. Their attention to detail and creative solutions made all the difference. Highly recommended!"</p>
+                    <div class="client-info">
+                        <h4>Priya Sharma</h4>
+                        <p>Homeowner, Indiranagar</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"The team at Design Aura understood our vision and brought it to life. Their professionalism and creativity are unmatched in the industry."</p>
+                    <div class="client-info">
+                        <h4>Rahul Verma</h4>
+                        <p>CEO, TechSolutions</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Add more testimonials as needed -->
+        </div>
+        
+        <div class="testimonial-cta">
+            <p>Ready to start your project?</p>
+            <a href="#contact" class="btn btn-primary">Get a Free Consultation</a>
+        </div>
+    </div>
+</section>
+<!-- Projects Section -->
+<section id="projects" class="projects">
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Projects</h2>
+            <p>Explore our latest design projects</p>
+        </div>
+        
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="bathroom">Bathroom</button>
+            <button class="filter-btn" data-filter="bedroom">Bedroom</button>
+            <button class="filter-btn" data-filter="dining">Dining</button>
+            <button class="filter-btn" data-filter="living">Living Room</button>
+        </div>
+        
+        <div class="masonry-grid">
+            <!-- Bathroom Projects -->
+            <div class="masonry-item" data-category="bathroom">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600566752225-9b4b8461aaf7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Luxury Bathroom">
+                    <div class="project-overlay">
+                        <h3>Luxury Bathroom</h3>
+                        <p>Modern and spacious bathroom design</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="masonry-item" data-category="bathroom">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a3bc309b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Modern Bathroom">
+                    <div class="project-overlay">
+                        <h3>Modern Bathroom</h3>
+                        <p>Minimalist design with premium finishes</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bedroom Projects -->
+            <div class="masonry-item" data-category="bedroom">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1400&q=80" alt="Master Bedroom">
+                    <div class="project-overlay">
+                        <h3>Master Bedroom</h3>
+                        <p>Elegant and comfortable retreat</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="masonry-item" data-category="bedroom">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1558&q=80" alt="Modern Bedroom">
+                    <div class="project-overlay">
+                        <h3>Modern Bedroom</h3>
+                        <p>Clean lines and warm textures</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Dining Projects -->
+            <div class="masonry-item" data-category="dining">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Elegant Dining">
+                    <div class="project-overlay">
+                        <h3>Elegant Dining</h3>
+                        <p>Perfect space for family gatherings</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="masonry-item" data-category="dining">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1600121731699-5d0013922535?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Modern Dining">
+                    <div class="project-overlay">
+                        <h3>Modern Dining</h3>
+                        <p>Contemporary design with a twist</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Living Room Projects -->
+            <div class="masonry-item" data-category="living">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1616486338815-3d98d60c7af3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Modern Living Room">
+                    <div class="project-overlay">
+                        <h3>Modern Living Room</h3>
+                        <p>Bright and airy living space</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="masonry-item" data-category="living">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1618221118493-9f99404d523f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Cozy Living Room">
+                    <div class="project-overlay">
+                        <h3>Cozy Living Room</h3>
+                        <p>Warm and inviting atmosphere</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="project-cta">
+            <a href="#contact" class="btn btn-primary">Start Your Project</a>
+        </div>
+    </div>
+</section>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Let's discuss your project</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Design Street, Bangalore - 560001</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@designaura.com</p>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Design Aura</h3>
+                    <p>Creating beautiful, functional spaces that inspire and delight.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-houzz"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Design Aura. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
